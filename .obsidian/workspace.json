@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -274,10 +274,10 @@
       "cimu-print:Print note": false
     }
   },
-  "active": "2f85c5a7a95e16e8",
+  "active": "d0ff943c9f58d5c0",
   "lastOpenFiles": [
-    "Demaine Ask.md",
     "EEG Proj.md",
+    "Demaine Ask.md",
     "Questions for Vatsal.md",
     "Planning/Meet w Drew 20-10.md",
     "Fall 2026/CS 231/HW 5.md",
