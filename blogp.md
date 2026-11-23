@@ -1,1 +1,7 @@
-In *Politics as a Vocation* Weber discusses the idea of living for politics vs living off politics. In his account, a person lives for politics if their reason for political involvement is rooted in a deep care for a cause or power. In contrast, a person lives off politics if their 
+In *Politics as a Vocation* Weber discusses the idea of living for politics vs living off politics. He says that a person lives for politics if their reason for political involvement is rooted in a deep care for a cause or power. In contrast, a person lives off politics if their primary incentive is making a living off of politics. A lot of the discussion was related to how these are not mutually exclusive, and how both sources of motivations have their downsides. I found this entire part interesting and was curious about how Weber would see the feasibility of living for politics in today's world. 
+
+Weber believes that living for politics requires a person to be independent of its income. For example, Rentiers and, to a degree, lawyers can afford it so they can live for politics, but most everyone else must live off it. The thing is a paycheck isn't the only dependence a politician can have. Even wealthy candidates depends on donors. Weber himself described bosses relying on financiers. 
+
+Further, campaign spending has seem to risen sharply since Weber wrote this piece. It seems natural that the cost to enter politics will always get higher and higher. 
+
+Some people do and will inevitably serve sincerely. But has that become rarer since the early 1900s, and can we project it to be even rarer in the future as dependencies become more complex and the barrier to entry into politics becomes harder?
