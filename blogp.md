@@ -1,0 +1,1 @@
+In *Politics as a Vocation* Weber discusses the idea of living for politics vs living off politics. In his account, a person lives for politics if their reason for political involvement is rooted in a deep care for a cause or power. In contrast, a person lives off politics if their 
