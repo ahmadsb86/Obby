@@ -109,12 +109,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "stuff.md",
+                "file": "Planning/Internships/LLNL computing internships.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "stuff"
+              "title": "LLNL computing internships"
             }
           },
           {
@@ -318,8 +318,10 @@
   },
   "active": "80d2d150a85ef59a",
   "lastOpenFiles": [
-    "NeuroImaging project.md",
+    "Planning/Internship Tracker.base",
+    "Planning/Internship Tracker.md",
     "stuff.md",
+    "NeuroImaging project.md",
     "EEG Proj.md",
     "claude settings.md",
     "daybound updates.md",
@@ -345,11 +347,8 @@
     "6.851/Non-adaptive Pred Lower Bound.md",
     "6.851/Persistant Data Structures.md",
     "Planning/Internships/Ramp internships.md",
-    "Planning/Internship Tracker.md",
-    "Planning/Internship Tracker.base",
     "course planning.md",
     "Fall 2026/MATH 120/HW 7.md",
-    "Planning/Untitled 1.md",
     "Untitled.canvas",
     "!attachments/Screenshot 2026-11-11 at 2.53.06 PM.png",
     "!attachments/Screenshot 2026-11-11 at 2.39.31 PM.png",
