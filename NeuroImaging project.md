@@ -17,4 +17,28 @@ Thanks a lot!
 Ahmad Safi
 
 
-I want to 
+
+Main ideas
+1. We create a realistic dry phantom designed for testing OPM-MEG systems with support for multiple location-configurable sources as well as head movement. To prevent artifacts from motor systems, we will use mechanical systems to drive subtle head movements from a motor circuit physically distant from the 
+
+
+Clinical Use: Given a turnkey system from an OPM-MEG manufacturer, a user should be able to use this phantom t
+
+
+Any OPM-MEG set up has some fixed noise sources that aren't 
+
+Essentially I have two phantoms in mind:
+
+1. Clinical Phantom: 
+
+Can't seem to verify online if this already ships with existing OPM-MEG systems, but seems useful if not. If it already does, maybe it could use some features?
+
+Let's say I rent an OPM-MEG system for my clinical study in my own lab's shielded room. There exist some systemic noise sources that are specific to my set-up. For example, background noise might have a specific characteristic spectral shape in my set-up, or maybe the specific magnetic shielding reflects magnetic fields predictably. It is possible that the effects of motion.  
+
+2. Developmental Phantom:
+
+Any OPM-MEG system given by a
+
+3. Clinical use 
+4. An OPM-MEG system can only be designed as good as its 
+5. Agentic AI systems have become incredibly 
