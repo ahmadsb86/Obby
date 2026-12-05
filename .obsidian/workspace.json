@@ -4,149 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "7274c9305c8e7f0f",
+        "id": "afa4767d9297cde5",
         "type": "tabs",
         "children": [
           {
-            "id": "ea3b1ae0f94814ae",
+            "id": "cdca3f0e327c83c4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fall 2026/MATH 120/Notes.md",
+                "file": "Fall 2026/MATH 120/Exam 2 Takehome.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Notes"
-            }
-          },
-          {
-            "id": "a5aa05e62fe5f1b6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall 2026/MATH 120/HW 2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "HW 2"
-            }
-          },
-          {
-            "id": "145c0465e43f4392",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Fall 2026/CS 231/HW 1.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "HW 1"
-            }
-          },
-          {
-            "id": "bf34dcd19bdec92e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Questions for Vatsal.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Questions for Vatsal"
-            }
-          },
-          {
-            "id": "d0ff943c9f58d5c0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Demaine Ask.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Demaine Ask"
-            }
-          },
-          {
-            "id": "4da41bb7bfa49b47",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "daybound updates.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "daybound updates"
-            }
-          },
-          {
-            "id": "9a962114e83bb2fa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NeuroImaging project.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "NeuroImaging project"
-            }
-          },
-          {
-            "id": "80d2d150a85ef59a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Planning/Internships/LLNL computing internships.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "LLNL computing internships"
-            }
-          },
-          {
-            "id": "2f85c5a7a95e16e8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "EEG Proj.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "EEG Proj"
-            }
-          },
-          {
-            "id": "0473563ae97cb35e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "claude settings.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "claude settings"
+              "title": "Exam 2 Takehome"
             }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "vertical"
@@ -316,46 +191,47 @@
       "cimu-print:Print note": false
     }
   },
-  "active": "80d2d150a85ef59a",
+  "active": "cdca3f0e327c83c4",
   "lastOpenFiles": [
+    "!attachments/Pasted image 20261205152018.png",
+    "Fall 2026/MATH 120/Notes.md",
+    "Fall 2026/MATH 120/HW 2.md",
+    "Fall 2026/CS 231/HW 1.pdf",
+    "Questions for Vatsal.md",
+    "Demaine Ask.md",
+    "daybound updates.md",
+    "NeuroImaging project.md",
+    "Planning/Internships/LLNL computing internships.md",
+    "EEG Proj.md",
+    "claude settings.md",
+    "Fall 2026/MATH 120/HW 1.md",
+    "!attachments/Pasted image 20261105231824.png",
+    "!attachments/Pasted image 20261105232754.png",
+    "!attachments/Pasted image 20261119032121.png",
+    "!attachments/Pasted image 20261205150109.png",
+    "!attachments/Pasted image 20260924215419.png",
+    "!attachments/;test.png",
+    "!attachments/Pasted image 20260914114104.png",
+    "!attachments/Pasted image 20260924205504.png",
+    "!attachments/Pasted image 20260924205533.png",
+    "!attachments/Pasted image 20260924205610.png",
+    "Planning/Fall Break Planning.md",
+    "Fall 2026/MATH 120/Exam 2 Takehome.md",
     "Planning/Internship Tracker.base",
     "Planning/Internship Tracker.md",
     "stuff.md",
-    "NeuroImaging project.md",
-    "EEG Proj.md",
-    "claude settings.md",
-    "daybound updates.md",
-    "Demaine Ask.md",
     "Untitled 4.md",
     "Writeup for Research Paper.md",
     "URTC Notes.md",
     "blogp.md",
-    "Questions for Vatsal.md",
     "Planning/Meet w Drew 20-10.md",
     "Fall 2026/CS 231/HW 5.md",
-    "Fall 2026/CS 231/HW 1.pdf",
     "Fall 2026/MATH 120/HW 8.md",
-    "!attachments/Screenshot 2026-11-19 at 5.24.50 PM.png",
-    "!attachments/Screenshot 2026-11-19 at 5.14.19 PM.png",
-    "Fall 2026/MATH 120/HW 2.md",
-    "!attachments/Pasted image 20261119032121.png",
-    "!attachments/Pasted image 20261119031425.png",
     "6.851/Memory Hierarchy Models 2.md",
-    "Fall 2026/MATH 120/Notes.md",
     "Fall 2026/MATH 120/Untitled 1.md",
     "6.851/Memory Hiearchy Models.md",
     "6.851/Non-adaptive Pred Lower Bound.md",
-    "6.851/Persistant Data Structures.md",
-    "Planning/Internships/Ramp internships.md",
-    "course planning.md",
-    "Fall 2026/MATH 120/HW 7.md",
     "Untitled.canvas",
-    "!attachments/Screenshot 2026-11-11 at 2.53.06 PM.png",
-    "!attachments/Screenshot 2026-11-11 at 2.39.31 PM.png",
-    "!attachments/Screenshot 2026-11-11 at 2.11.28 PM.png",
-    "!attachments/Pasted image 20261105232754.png",
-    "!attachments/Pasted image 20261105232020.png",
-    "!attachments/Pasted image 20261105231824.png",
     "Fall 2026/CHEM 111",
     "Fall 2026/MH HW",
     "Planning/Internships",
