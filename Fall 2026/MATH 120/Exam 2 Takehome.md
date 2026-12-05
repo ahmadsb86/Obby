@@ -35,3 +35,29 @@ There is only one box that matches this criteria and it is the bottom-most middl
 
 # Problem 4
 
+a) First, let's define the region $R$ on the $xy$ plane that the portico sits on top of. This region spans from $x=-15$ to $x=15$, so our $x$ integral must sweep from $-15$ to $15$. Now, for a specific value of $x$, we can see that the region $R$ spans from $y=-30$ till till the rotunda. 
+
+Since the Rotunda is centered around $(0,0)$ and has radius $21$, the equation of its perimeter on the $xy$ plane would be $y = \pm\sqrt{ 21^{2} - x^{2} }$. For the purpose of defining $R$, we really only care about the negative part since that is what intersects first with the portico. 
+
+Thus, we can say that for a specific $x$-slice in region $R$, our $y$ values must sweep from $-30$ to $-\sqrt{ 21^{2} - x^{2} }$.
+
+After we have defined $R$, finding the volume is just a matter of then integrating from $z=0$ to $z=20$ within the $R$ integral. Therefore, the full integral becomes,
+
+$$
+	\int_{-15}^{15} \int_{-30}^{\sqrt{ 21^{2} -x^{2} }} \int_{0}^{20} 1 \, dz  \, dy  \, dx 
+$$
+
+b) The base of the rotunda is just a circle of radius 21. One way to think about sweeping a circular region in cartesian coordinates is that the $x$-values sweep from $-21$ to $21$ and the $y$ values sweep from $-\sqrt{ 21^{2}-x^{2} }$ to $\sqrt{ 21^{2}-x^{2} }$. Since the equation of a circle is "symmetrical" about $x$ and $y$, we can also do it the other way (swapping $x$ and $y$). For the rest of this question, though, I'll just use the ordering mentioned previously.
+
+The integrand inside this $R$ integral should just be the height of the dome at any particular $x$ and $y$. According to the equation given in the question, this is just
+$$
+	z = 20 + \sqrt{ 441 - x^{2} - y^{2} }
+$$
+Therefore, our complete integral becomes
+
+$$
+	\int_{-21}^{21} \int_{-\sqrt{ 21^{2} - x^{2} }}^{\sqrt{ 21^{2}-x^{2} }} \left(  \sqrt{ 441 - x^{2} - y^{2} } + 20 \right) \, dy  \, dx 
+$$
+Since this wi
+
+c)
