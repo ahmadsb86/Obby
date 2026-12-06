@@ -1,8 +1,9 @@
 # Problem 1
 
-![[Pasted image 20261205150109.png]]
+![[Pasted image 20261205161803.png]]
 
 # Problem 2
+
 ![[Pasted image 20261205150303.png]]
 
 # Problem 3
@@ -58,6 +59,13 @@ Therefore, our complete integral becomes
 $$
 	\int_{-21}^{21} \int_{-\sqrt{ 21^{2} - x^{2} }}^{\sqrt{ 21^{2}-x^{2} }} \left(  \sqrt{ 441 - x^{2} - y^{2} } + 20 \right) \, dy  \, dx 
 $$
-Since this wi
+Since this will be harder to compute later on, we can convert to cylindrical coordinates:
 
-c)
+$$
+	\int_{0}^{2\pi} \int_{0}^{21} \left(  \sqrt{ 21^{2} - r^{2} } + 20 \right)r \, dr  \, d\theta
+$$
+
+c) 
+
+
+![[Pasted image 20261205161512.png]]
