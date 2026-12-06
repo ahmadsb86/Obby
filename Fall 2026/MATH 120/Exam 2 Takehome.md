@@ -1,8 +1,13 @@
 # Problem 1
 
-![[Pasted image 20261205161803.png]]
+![[Pasted image 20261206130206.png]]
 
 # Problem 2
+
+
+For this question, I split the shape into three curved areas and the $1 \times 1$ square in the bottom left. The total area came out to be 4/3. 
+
+*Note: I added the area of c instead of subtracting because the integral would return a negative value*
 
 ![[Pasted image 20261205150303.png]]
 
@@ -29,9 +34,9 @@ $$
 $$
 So we have to find a $2 \times 1$ rectangle in the region $R$, such that its lowest point is 4 (or larger) and its heighest point is 6 (or lower).
 
-![[Pasted image 20261205152018.png]]
+![[Pasted image 20261206131607.png]]
 
-There is only one box that matches this criteria and it is the bottom-most middle box. 
+A box that matches this criteria is at $2 \leq x \leq 4$ and $0.5 \leq y \leq 1.5$. The max z-value here is 6 and min z-value is 4.
 
 
 # Problem 4
@@ -67,5 +72,6 @@ $$
 
 c) 
 
+Computing the integral above using chain rule and adding to the porticuo volume given in question.
 
-![[Pasted image 20261205161512.png]]
+![[Pasted image 20261206131246.png]]
