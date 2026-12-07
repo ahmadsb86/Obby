@@ -1,182 +1,56 @@
 {
   "main": {
-    "id": "3c9b4031c7346779",
+    "id": "a9d7f33905318940",
     "type": "split",
     "children": [
       {
-        "id": "2614ea472e841e55",
+        "id": "59e7203b0fae751f",
         "type": "tabs",
         "children": [
           {
-            "id": "4c216410484c98df",
+            "id": "26908aa257ba390a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Haverford Prefrosh Summer/Todo.md",
+                "file": "NeuroImaging project.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Todo"
+              "title": "NeuroImaging project"
             }
           },
           {
-            "id": "7016a8df7bf65910",
+            "id": "c2c20b2e76e7ce04",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Algorithmica/4. Compilation.md",
+                "file": "hind swaraj sum.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. Compilation"
-            }
-          },
-          {
-            "id": "91269411bb663ec7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Algorithmica/4. Compilation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "4. Compilation"
-            }
-          },
-          {
-            "id": "d4101aa29b957da5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Algorithmica/4. Compilation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "4. Compilation"
-            }
-          },
-          {
-            "id": "66aab582fc77bcd5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Algorithmica/5. Profiling.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "5. Profiling"
-            }
-          },
-          {
-            "id": "75fb8cce6ba5138a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "8. External Memory.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "8. External Memory"
-            }
-          },
-          {
-            "id": "aafe9f348af72500",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Algorithmica/5. Profiling.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "5. Profiling"
-            }
-          },
-          {
-            "id": "ecafb68ca7b42dd1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Blogpost.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Blogpost"
-            }
-          },
-          {
-            "id": "d6a48ccf7f9eb537",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Blogpost.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Blogpost"
-            }
-          },
-          {
-            "id": "85175113b54ab9f0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Planning/To-do.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "To-do"
-            }
-          },
-          {
-            "id": "49f210e81dda0aaf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Planning/To-do.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "To-do"
+              "title": "hind swaraj sum"
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "ec9d69d176adaf23",
+    "id": "e889c8fbc3a762f8",
     "type": "split",
     "children": [
       {
-        "id": "bfbfc0da5a3af99a",
+        "id": "275cfe99da6d866c",
         "type": "tabs",
         "children": [
           {
-            "id": "4a53b9b6ce85a9b1",
+            "id": "cf84153dedb03fed",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -191,7 +65,7 @@
             }
           },
           {
-            "id": "b032e244c238e659",
+            "id": "ee0a6b5103a47d42",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -208,7 +82,7 @@
             }
           },
           {
-            "id": "c7c9d65fff273734",
+            "id": "5314d29594eea4c0",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -227,20 +101,20 @@
     "width": 300
   },
   "right": {
-    "id": "43239c9e4e8d3059",
+    "id": "9229a03163f96d78",
     "type": "split",
     "children": [
       {
-        "id": "f5a3350475d683d3",
+        "id": "bbdde5b9a2f486af",
         "type": "tabs",
         "children": [
           {
-            "id": "ba9d4ec1cb670c64",
+            "id": "7b4d6b2ecd336ce8",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "todo.md",
+                "file": "hind swaraj sum.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -254,12 +128,12 @@
             }
           },
           {
-            "id": "c7788dca1513a831",
+            "id": "7695e7f41e566a92",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "todo.md",
+                "file": "hind swaraj sum.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -268,7 +142,7 @@
             }
           },
           {
-            "id": "a8c7366d5f401198",
+            "id": "36799aca1e5efbe0",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -283,7 +157,7 @@
             }
           },
           {
-            "id": "e573485db8857e3d",
+            "id": "39293b2b7edf24a9",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -297,12 +171,12 @@
             }
           },
           {
-            "id": "a2ef4a09b82823a4",
+            "id": "b734d3c080ebcaf0",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Haverford Prefrosh Summer/Todo.md",
+                "file": "hind swaraj sum.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -311,17 +185,15 @@
               "title": "Outline"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "cimu-print:Print note": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -329,58 +201,14 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "github-sync:Sync with Remote": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "cimu-print:Print note": false
     }
   },
-  "active": "49f210e81dda0aaf",
+  "active": "c2c20b2e76e7ce04",
   "lastOpenFiles": [
-    "Planning/Internship Tracker.md",
-    "Planning/Internship Plan 2026-27.md",
-    "Planning/To-do.md",
-    "Untitled 2.md",
-    "Planning/Meet w Drew 20-10.md",
-    "Fall 2026/MATH 120/Untitled.md",
-    "Fall 2026/MATH 120/HW 5.md",
-    "!attachments/Screenshot 2026-10-28 at 3.42.18 PM.png",
-    "!attachments/Screenshot 2026-10-28 at 3.31.58 PM.png",
-    "!attachments/Screenshot 2026-10-28 at 3.14.32 PM.png",
-    "!attachments/Screenshot 2026-10-28 at 2.39.00 PM.png",
-    "Untitled 1.md",
-    "HNSW/Untitled.md",
-    "HNSW/HNSW Ideas.md",
-    "HNSW/HNSW Frac Cascade Idea.md",
-    "Blogpost.md",
-    "Finances.md",
-    "todo.md",
-    "Untitled.md",
-    "URTC Notes.md",
-    "Planning/Internships/Waterloo USEQIP.md",
-    "Planning/Internships/UberSTAR.md",
-    "Planning/Internships/Two Sigma first-year SWE internship.md",
-    "Planning/Internships/TACC REU (UT Austin).md",
-    "Planning/Internships/SIG First-Year Discovery.md",
-    "Planning/Internships/Rochester Institute of Optics REU (quantum photonics).md",
-    "Planning/Internships/Ramp internships.md",
-    "Planning/Internships/Qiskit Global Summer School.md",
-    "Planning/Internships/Putnam (register via math dept).md",
-    "Planning/Internships/Penn - Ryan Marcus.md",
-    "Planning/Internships",
-    "Planning/Internship Tracker.base",
-    "Planning",
-    "Fall 2026/POLSCI 171/The Right to Be Hostile.pdf",
-    "Fall 2026/CS 231/HW 1.pdf",
-    "Fall 2026/POLSCI 171",
-    "Fall 2026/MH HW",
-    "Fall 2026/MATH 120",
-    "Fall 2026/CS 231",
-    "Fall 2026/CHEM 111",
-    "!attachments/Screenshot 2026-09-24 at 9.53.48 PM.png",
-    "!attachments/Screenshot 2026-09-24 at 9.53.18 PM.png",
-    "!attachments/Screenshot 2026-09-24 at 9.53.08 PM.png",
-    "!attachments/Screenshot 2026-09-10 at 11.44.54 PM.png",
-    "!attachments/Screenshot 2026-09-10 at 11.39.17 PM.png",
-    "!attachments/Screenshot 2026-09-10 at 11.27.24 PM.png",
-    "Untitled.canvas"
+    "NeuroImaging project.md",
+    "hind swaraj sum.md"
   ]
 }

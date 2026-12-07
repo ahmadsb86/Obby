@@ -4,8 +4,15 @@
   "pluginVersion": "1.0.5",
   "vaultPath": "C:\\Users\\Ahmad\\Documents\\Obby",
   "host": "127.0.0.1",
+<<<<<<< HEAD
   "port": 62669,
   "token": "4391391e1a559fdc43b9a3400bfc3aa05cf2ab1217b31ca8dc0a7fb292d8e7f4",
   "pid": 28988,
   "startedAt": "2026-12-07T01:11:12.797Z"
+=======
+  "port": 49157,
+  "token": "e10395bab2f554b3332a11722111c0711ea5c6acf44786a8154adb087c0b9727",
+  "pid": 938,
+  "startedAt": "2026-12-06T17:47:07.177Z"
+>>>>>>> ae99b62ce60b36700f19401b61921a68c1249ada
 }
