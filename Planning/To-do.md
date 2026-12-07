@@ -1,4 +1,10 @@
+<<<<<<< HEAD
                                                                                                                                                                                                                                                                                                                                                                                                                           **TODO**
+=======
+
+ 
+ **TODO**
+>>>>>>> 77c8fd0ff25c48a58ea230b87a05b4be26f72c0e
 - [x] Chem quiz tomorrow
 - [x] EMAIL Dr. Jean Galliar to meet again
 - [x] Email Matt lucker
