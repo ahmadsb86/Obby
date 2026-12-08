@@ -1,6 +1,16 @@
 # Problem 1
 
-The longest paths are:
+Depending on whether we include 0 or not, the following graphs are formed:
+![[Pasted image 20261208180927.png|327]]
+
+Since the cases including 0 are way more, I'll assume the problem wants me to exclude 0. Then, the longest paths are:
+$$
+\begin{align}  
+&2, 3, 1, 4, 7, 5, 6 \qquad 3, 2, 1, 4, 7, 5, 6 \  
+&2, 3, 1, 4, 7, 6, 5 \qquad 3, 2, 1, 4, 7, 6, 5  
+\end{align}
+$$
+
 
 # Problem 2
 
@@ -61,11 +71,21 @@ where $k \geq 1$.
 
 We know $v_0$ is adjacent to $v_1$, so $\deg(v_0) \geq 1$. Suppose $v_0$ has some other neighbor $w \neq v_1$. There are two cases.
 
-If $w$ is on $P$, then $w = v_i$ for some $i \geq 2$. Then $v_0, v_1, \dots, v_i, v_0$ is a cycle, which is impossible because a tree has no cycles.
+1. If $w$ is on $P$, then $w = v_i$ for some $i \geq 2$. Then $v_0, v_1, \dots, v_i, v_0$ is a cycle, which is impossible because a tree has no cycles. Therefore this case is a contradiction.
 
-If $w$ is not on $P$, then $w, v_0, v_1, \dots, v_k$ is a path of length $k + 1$. This contradicts $P$ being a longest path.
+2. If $w$ is not on $P$, then $w, v_0, v_1, \dots, v_k$ is a path of length $k + 1$. This contradicts $P$ being a longest path. Therefore this case is a contradiction.
 
-Both cases lead to a contradiction, so $v_1$ is the only neighbor of $v_0$, and $\deg(v_0) = 1$. The same argument applied to the other end of $P$ shows $\deg(v_k) = 1$. Since $v_0 \neq v_k$, $T$ has at least two vertices of degree one
+Both cases lead to a contradiction, so $v_1$ is the only neighbor of $v_0$, and $\deg(v_0) = 1$. The same argument applied to the other end of $P$ shows $\deg(v_k) = 1$. Since $v_0 \neq v_k$, $T$ has at least two vertices of degree one.
 
 # Problem 5
-Since any two vertices are neighbors, this problem reduces to the number of sequences of 4 vertices. The cyclic path then would just be the sequence starting with these 4 vertices and then ending with the first vertex again. How many sequences of length 4 can you make out of $n$ elements? We
+
+Since any two vertices are neighbors, this problem reduces to the number of sequences of 4 vertices. The cyclic path then would just be the sequence starting with these 4 vertices and then ending with the first vertex again. How many sequences of length 4 can you make out of $n$ elements? We need the 4 vertices to be distinct, so there are $n$ choices for the first vertex, $n-1$ for the second, $n-2$ for the third, and $n-3$ for the fourth:
+$$
+n(n-1)(n-2)(n-3)
+$$
+But this overcounts because the same cycle can be written starting at any of its 4 vertices, and it can be traversed in either of 2 directions. Hence, each cycle is counted exactly $4 \cdot 2 = 8$ times, and the number of cycles in $K_n$ with exactly 4 distinct vertices is
+$$
+\begin{align}  
+\frac{n(n-1)(n-2)(n-3)}{8}
+\end{align}
+$$
