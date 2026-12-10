@@ -1,4 +1,4 @@
-# Problem 1
+5# Problem 1
 
 Depending on whether we include 0 or not, the following graphs are formed:
 ![[Pasted image 20261208180927.png|327]]
