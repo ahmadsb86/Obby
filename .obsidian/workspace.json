@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NeuroImaging project.md",
+                "file": "HW 6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NeuroImaging project"
+              "title": "HW 6"
             }
           }
         ],
@@ -222,6 +222,9 @@
   },
   "active": "e981b73a86deb31d",
   "lastOpenFiles": [
+    "Fall 2026/CS 231/HW 5.md",
+    "Fall 2026/MATH 120/HW 6.md",
+    "NeuroImaging project.md",
     "HW 6.md",
     "!attachments/Pasted image 20261208180927.png",
     "Untitled.md",
@@ -239,7 +242,6 @@
     "Questions for Vatsal.md",
     "Demaine Ask.md",
     "daybound updates.md",
-    "NeuroImaging project.md",
     "Planning/Internships/LLNL computing internships.md",
     "EEG Proj.md",
     "claude settings.md",
@@ -256,7 +258,6 @@
     "URTC Notes.md",
     "blogp.md",
     "Planning/Meet w Drew 20-10.md",
-    "Fall 2026/CS 231/HW 5.md",
     "Fall 2026/MATH 120/HW 8.md",
     "6.851/Memory Hierarchy Models 2.md",
     "Untitled.canvas",
