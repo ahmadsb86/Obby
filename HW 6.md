@@ -90,4 +90,3 @@ $$
 \end{align}
 $$
 
-Since all verticies are connected, we just need to count the number of possible sequences of length 4 to get the total number of possible cycles and account for double counting. The number of sequences of length 4 is n(n-1)(n-2)(n-3). Each cycle gets counted 4x2 times like this (since there are 4 verticies that you can start from and you can go in one of two ways) so in total we have to divide by 8. This gets us 
