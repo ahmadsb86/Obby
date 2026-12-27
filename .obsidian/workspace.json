@@ -48,9 +48,19 @@
               "icon": "lucide-file",
               "title": "Fall Break Planning"
             }
+          },
+          {
+            "id": "0fcfc25b0545ddce",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -220,8 +230,21 @@
       "cimu-print:Print note": false
     }
   },
-  "active": "e981b73a86deb31d",
+  "active": "0fcfc25b0545ddce",
   "lastOpenFiles": [
+    "Untitled 1.md",
+    "NeuroImaging Proj/stuff.md",
+    "NeuroImaging Proj/NeuroImaging project.md",
+    "NeuroImaging Proj/EEG Proj.md",
+    "NeuroImaging Proj",
+    "Mike Research/Writeup for Research Paper.md",
+    "Mike Research",
+    "Fall 2026/POLSCI 171/hind swaraj sum.md",
+    "Fall 2026/POLSCI 171/blogp.md",
+    "Fall 2026/POLSCI 171/Questions for Vatsal.md",
+    "Fall 2026/POLSCI 171/Essay 2.md",
+    "Fall 2026/POLSCI 171/Blogpost.md",
+    "Planning/Fall Break Planning.md",
     "HW 6.md",
     "NeuroImaging project.md",
     "Untitled.canvas",
@@ -246,27 +269,15 @@
     "Questions for Vatsal.md",
     "Demaine Ask.md",
     "daybound updates.md",
-    "Planning/Internships/LLNL computing internships.md",
-    "EEG Proj.md",
-    "claude settings.md",
-    "Fall 2026/MATH 120/HW 1.md",
     "!attachments/Pasted image 20261105231824.png",
     "!attachments/Pasted image 20261105232754.png",
     "!attachments/Pasted image 20261119032121.png",
-    "Planning/Fall Break Planning.md",
     "Planning/Internship Tracker.base",
-    "Planning/Internship Tracker.md",
-    "stuff.md",
-    "blogp.md",
-    "Planning/Meet w Drew 20-10.md",
-    "Fall 2026/MATH 120/HW 8.md",
     "Fall 2026/CHEM 111",
     "Fall 2026/MH HW",
     "Planning/Internships",
     "Planning",
     "Fall 2026",
-    "Fall 2026/POLSCI 171/The Right to Be Hostile.pdf",
-    "!attachments",
-    "Fall 2026/CS 231"
+    "Fall 2026/POLSCI 171/The Right to Be Hostile.pdf"
   ]
 }
