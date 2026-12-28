@@ -11,14 +11,30 @@
             "id": "26908aa257ba390a",
             "type": "leaf",
             "state": {
+              "type": "bases",
+              "state": {
+                "file": "Planning/Internship Tracker.base",
+                "viewName": "Upcoming"
+              },
+              "icon": "lucide-table",
+              "title": "Internship Tracker"
+            }
+          },
+          {
+            "id": "56ec4482d9133149",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "Demaine Ask.md",
+                "file": "Planning/Internships/Jane Street FTTP.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Demaine Ask"
+              "title": "Jane Street FTTP"
             }
           },
           {
@@ -27,12 +43,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled 1.md",
+                "file": "Planning/Internships/DOE SULI.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "DOE SULI"
             }
           }
         ],
@@ -206,10 +225,17 @@
       "cimu-print:Print note": false
     }
   },
-  "active": "d81da2bb03e3a866",
+  "active": "56ec4482d9133149",
   "lastOpenFiles": [
-    "Untitled 1.md",
+    "Planning/Internship Tracker.base",
+    "Planning/Drafting thoughts on AI and my academic trajectory.md",
+    "Planning/Fall Break Planning.md",
+    "Planning/Internships/Arkansas Physics REU.md",
     "Demaine Ask.md",
+    "Planning/Internships/DOE SULI.md",
+    "Planning/Internship Tracker.md",
+    "Planning/Lock In.md",
+    "Untitled 1.md",
     "Untitled.md",
     "HW 6.md",
     "!attachments/Pasted image 20261208180927.png",
@@ -224,19 +250,12 @@
     "todo.md",
     "NeuroImaging Proj/stuff.md",
     "f.md",
-    "Planning/Lock In.md",
     "NeuroImaging Proj",
     "Mike Research",
     "course planning.md",
     "claude settings.md",
     "Planning/Meet w Drew 20-10.md",
     "Planning/NVIDIA Ignite.md",
-    "NeuroImaging Proj/NeuroImaging project.md",
-    "Planning/Untitled.md",
-    "Planning/To-do.md",
-    "Planning/Stats 5.md",
-    "Planning/Untitled 1.md",
-    "claude skills/thermo nuclear code quality review.md",
-    "Fall 2026/POLSCI 171/hind swaraj sum.md"
+    "NeuroImaging Proj/NeuroImaging project.md"
   ]
 }
