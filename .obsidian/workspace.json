@@ -43,7 +43,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled 3.md",
+                "file": "Planning/Internship Plan 2026-27.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -51,7 +51,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Untitled 3"
+              "title": "Internship Plan 2026-27"
             }
           },
           {
@@ -244,12 +244,13 @@
   },
   "active": "17f7c45a4506e174",
   "lastOpenFiles": [
-    "Untitled 2.md",
+    "Planning/Fall Break Planning.md",
+    "Planning/Internship Plan 2026-27.md",
+    "Planning/Drafting thoughts on AI and my academic trajectory.md",
     "Untitled 3.md",
+    "Untitled 2.md",
     "Planning/Internships/Jane Street FTTP.md",
     "Planning/Internship Tracker.base",
-    "Planning/Drafting thoughts on AI and my academic trajectory.md",
-    "Planning/Fall Break Planning.md",
     "Planning/Internships/Arkansas Physics REU.md",
     "Demaine Ask.md",
     "Planning/Internships/DOE SULI.md",
@@ -273,7 +274,6 @@
     "Mike Research",
     "course planning.md",
     "claude settings.md",
-    "Planning/Meet w Drew 20-10.md",
-    "Planning/NVIDIA Ignite.md"
+    "Planning/Meet w Drew 20-10.md"
   ]
 }
