@@ -43,24 +43,17 @@
               "state": {
                 "file": "Planning/Fall Break Planning.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Fall Break Planning"
             }
-          },
-          {
-            "id": "0fcfc25b0545ddce",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -230,7 +223,7 @@
       "cimu-print:Print note": false
     }
   },
-  "active": "0fcfc25b0545ddce",
+  "active": "e981b73a86deb31d",
   "lastOpenFiles": [
     "Untitled 1.md",
     "NeuroImaging Proj/stuff.md",

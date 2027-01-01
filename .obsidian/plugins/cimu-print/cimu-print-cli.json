@@ -2,17 +2,10 @@
   "version": 1,
   "pluginId": "cimu-print",
   "pluginVersion": "1.0.5",
-  "vaultPath": "C:\\Users\\Ahmad\\Documents\\Obby",
+  "vaultPath": "/Users/ahmad/Documents/Obby",
   "host": "127.0.0.1",
-<<<<<<< HEAD
-  "port": 49887,
-  "token": "6b6e0479989b1e9540c0366c80812abf8bcf4ea9c7772762415b371ceae3ff00",
-  "pid": 11113,
-  "startedAt": "2026-12-26T23:45:51.256Z"
-=======
-  "port": 65401,
-  "token": "c95ec548203178e29f96f2b78c026e0cb3be6dd8074cd7e0c4c2d2a644c19a5f",
-  "pid": 18084,
-  "startedAt": "2026-12-26T20:20:23.268Z"
->>>>>>> 8f159285cda68bbd8c0050009c1943a6b8c89b2e
+  "port": 56138,
+  "token": "f77019e075fc28206355cb46fe816f199d5ebaaf719744a01aa49e80fd902294",
+  "pid": 59164,
+  "startedAt": "2027-01-01T19:23:15.643Z"
 }
