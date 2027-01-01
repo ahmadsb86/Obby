@@ -51,9 +51,19 @@
               "icon": "lucide-file",
               "title": "Fall Break Planning"
             }
+          },
+          {
+            "id": "6ea5375e6df0a02a",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -223,8 +233,11 @@
       "cimu-print:Print note": false
     }
   },
-  "active": "e981b73a86deb31d",
+  "active": "6ea5375e6df0a02a",
   "lastOpenFiles": [
+    "Untitled 3.md",
+    "Untitled 2.md",
+    "Planning/Fall Break Planning.md",
     "Untitled 1.md",
     "NeuroImaging Proj/stuff.md",
     "NeuroImaging Proj/NeuroImaging project.md",
@@ -237,7 +250,6 @@
     "Fall 2026/POLSCI 171/Questions for Vatsal.md",
     "Fall 2026/POLSCI 171/Essay 2.md",
     "Fall 2026/POLSCI 171/Blogpost.md",
-    "Planning/Fall Break Planning.md",
     "HW 6.md",
     "NeuroImaging project.md",
     "Untitled.canvas",
@@ -260,8 +272,6 @@
     "Fall 2026/MATH 120/HW 2.md",
     "Fall 2026/CS 231/HW 1.pdf",
     "Questions for Vatsal.md",
-    "Demaine Ask.md",
-    "daybound updates.md",
     "!attachments/Pasted image 20261105231824.png",
     "!attachments/Pasted image 20261105232754.png",
     "!attachments/Pasted image 20261119032121.png",
