@@ -58,7 +58,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "11517 qua.md",
+                "file": "Bagel.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -66,7 +66,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "11517 qua"
+              "title": "Bagel"
             }
           }
         ],
@@ -242,10 +242,10 @@
   },
   "active": "6ea5375e6df0a02a",
   "lastOpenFiles": [
+    "11517 qua.md",
+    "Bagel.md",
     "Untitled 1.md",
     "Script.md",
-    "Untitled 3.md",
-    "11517 qua.md",
     "Planning/Fall Break Planning.md",
     "NeuroImaging Proj/stuff.md",
     "NeuroImaging Proj/NeuroImaging project.md",
